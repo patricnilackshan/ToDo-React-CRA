@@ -1,72 +1,84 @@
-# Getting Started with Create React App
+<div align="center">
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# ToDo Create React App
 
-## Available Scripts
+A to-do list app built with React (Create React App) featuring search, inline editing and `localStorage` persistence.
 
-In the project directory, you can run:
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Create React App](https://img.shields.io/badge/Create_React_App-09D3AC?style=flat-square&logo=createreactapp&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
 
-### `npm start`
+</div>
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Overview
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+A personal learning project bootstrapped with [Create React App](https://github.com/facebook/create-react-app). The app keeps its list in React state with `useState`, splits the UI into small function components (header, add form, search, list, footer), and writes every change to the browser's `localStorage` under the `todo_list` key.
 
-### `npm test`
+## Features
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Add new to-do items
+- Mark items as done with a checkbox (completed items are struck through)
+- Edit an item's text inline
+- Delete items
+- Live search that filters the list as you type
+- Footer showing the total item count
+- Persistence across reloads via `localStorage`
 
-### `npm run build`
+## Tech Stack
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+| Layer | Technology |
+|-------|------------|
+| UI | React 18, JavaScript |
+| Tooling | Create React App (`react-scripts` 5) |
+| Icons | react-icons (Font Awesome set) |
+| Testing | Jest, React Testing Library |
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Getting Started
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Prerequisites
+- Node.js 16+ and npm
 
-### `npm run eject`
+### Installation & Run
+```bash
+git clone https://github.com/patricnilackshan/ToDo-Create-React-App.git
+cd ToDo-Create-React-App
+npm install
+npm install react-icons   # used by src/Content.js but not yet listed in package.json
+npm start                 # dev server at http://localhost:3000
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Available Scripts
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+| Command | Description |
+|---------|-------------|
+| `npm start` | Runs the app in development mode at [http://localhost:3000](http://localhost:3000) with hot reload |
+| `npm test` | Launches the test runner in interactive watch mode |
+| `npm run build` | Builds an optimized, minified production bundle into `build/` |
+| `npm run eject` | Copies the CRA build configuration into the project (one-way operation) |
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+See the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started) for more details.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Project Structure
 
-## Learn More
+```
+ToDo-Create-React-App/
+├── public/              # index.html, icons, manifest
+├── src/
+│   ├── App.js           # state, localStorage persistence, add/edit/check/delete handlers
+│   ├── Header.js        # page header
+│   ├── AddItem.js       # new-item form
+│   ├── Search.js        # search box
+│   ├── Content.js       # list rendering with check, edit and delete controls
+│   ├── Footer.js        # item count
+│   └── index.js         # entry point
+└── package.json
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## License
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Distributed under the MIT License. See [`LICENSE`](LICENSE) for details.
 
-### Code Splitting
+## Author
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=patricnilackshan.To-Do-List-by-CreateReactApp" />
+**Patric Nilackshan** — [GitHub](https://github.com/patricnilackshan) · [LinkedIn](https://linkedin.com/in/patricnilackshan)
