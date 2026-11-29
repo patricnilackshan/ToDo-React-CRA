@@ -41,8 +41,8 @@ A personal learning project bootstrapped with [Create React App](https://github.
 
 ### Installation & Run
 ```bash
-git clone https://github.com/patricnilackshan/todo-react-cra.git
-cd todo-react-cra
+git clone https://github.com/patricnilackshan/ToDo-React-CRA.git
+cd ToDo-React-CRA
 npm install
 npm start                 # dev server at http://localhost:3000
 ```
@@ -61,7 +61,7 @@ See the [Create React App documentation](https://facebook.github.io/create-react
 ## Project Structure
 
 ```
-todo-react-cra/
+ToDo-React-CRA/
 ├── public/              # index.html, icons, manifest
 ├── src/
 │   ├── App.js           # state, localStorage persistence, add/edit/check/delete handlers
