@@ -44,7 +44,6 @@ A personal learning project bootstrapped with [Create React App](https://github.
 git clone https://github.com/patricnilackshan/ToDo-Create-React-App.git
 cd ToDo-Create-React-App
 npm install
-npm install react-icons   # used by src/Content.js but not yet listed in package.json
 npm start                 # dev server at http://localhost:3000
 ```
 
